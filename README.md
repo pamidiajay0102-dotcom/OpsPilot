@@ -187,8 +187,14 @@ This folder contains screenshots of the application interface. The images provid
 [View the Code0 development screenshots and records](https://drive.google.com/drive/folders/1EjZ4wWzVytDDrdML6YeMmDbwcGy2QM63?usp=sharing)
 
 These materials document the Code0-assisted development workflow. Code0 was used as a development aid to support project work; it is not included as a feature, service, or runtime integration in OpsPilot. The application itself does not include AI features or AI integrations.
+Code0 was used as a development assistance tool throughout the development of OpsPilot. It helped me understand the existing project structure, explore the frontend and backend architecture, identify important files, and review the application's implementation.
 
-**Sharing note:** These Google Drive links must be accessible to reviewers. Set the relevant files and folders to **Anyone with the link – Viewer**, or grant access to the intended reviewers.
+How I Used Code0
+Project Structure Analysis: Used Code0 to explore the repository and understand the organization of frontend and backend folders.
+Codebase Exploration: Asked Code0 to identify important application entry points, MongoDB models, API routes, and project files.
+Development Guidance: Used Code0 to understand how different parts of the application are organized and how they work together.
+Code Understanding: Used its explanations to become more familiar with the existing codebase before making changes.
+Development Workflow: Used Code0 as a supporting tool during development and project investigation.
 
 **Live API base URL currently configured in the frontend example:** https://opspilot-1-nxos.onrender.com/api
 
