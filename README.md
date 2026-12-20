@@ -165,9 +165,34 @@ Backend:
 ```bash
 npm test
 ```
+
+## Screenshots and demo video
+
+The following resources provide a visual walkthrough of OpsPilot and supporting project evidence.
+
+### Demo video
+
+[Watch the OpsPilot application demo](https://drive.google.com/file/d/1HDrczay5XlNgSFeq8Z__BJeZ7lrrBRqG/view?usp=sharing)
+
+The recorded walkthrough demonstrates the main application experience, including signing in, viewing the dashboard, managing support tickets, creating a ticket, reviewing ticket details, monitoring SLAs, and viewing reports. Use the video to see how the main workflows fit together.
+
+### Application screenshots
+
+[View the OpsPilot screenshots on Google Drive](https://drive.google.com/drive/folders/1lQZMos3gVvhFH6vpHUZbJvt-tuBMHZ_V?usp=drive_link)
+
+This folder contains screenshots of the application interface. The images provide a quick visual reference for the dashboard and other OpsPilot screens without needing to run the application locally.
+
+### Code0 development evidence
+
+[View the Code0 development screenshots and records](https://drive.google.com/drive/folders/1EjZ4wWzVytDDrdML6YeMmDbwcGy2QM63?usp=sharing)
+
+These materials document the Code0-assisted development workflow. Code0 was used as a development aid to support project work; it is not included as a feature, service, or runtime integration in OpsPilot. The application itself does not include AI features or AI integrations.
+
+**Sharing note:** These Google Drive links must be accessible to reviewers. Set the relevant files and folders to **Anyone with the link – Viewer**, or grant access to the intended reviewers.
+
 **Live API base URL currently configured in the frontend example:** https://opspilot-1-nxos.onrender.com/api
 
-A frontend live-demo URL and a short screen-recording link should be added here once confirmed. The API URL above is an API endpoint, not a clickable frontend demonstration.
+The API URL above is an API endpoint, not a clickable frontend demonstration.
 
 ## AI development experience: Code0
 
