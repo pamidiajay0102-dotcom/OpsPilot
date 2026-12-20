@@ -183,20 +183,13 @@ A frontend live-demo URL and a short screen-recording link should be added here 
 
 Code0 was used as a development aid during the implementation process. Its role was limited to helping with development work; it is not embedded in OpsPilot, and the application does not send user data to an AI service or depend on an AI API at runtime.
 
-**The exact 3–5 Code0 tasks, prompts, and outcomes still need to be filled in from the developer's actual Code0 history.** They are intentionally not invented in this README. For each task, document:
-1. The concrete task and relevant file/feature.
-2. What you asked Code0 to do.
-3. What suggestions or code it produced.
-4. How you reviewed, tested, and verified the result yourself.
-5. The outcome (including any changes you made to its suggestion).
+The following entry is based on the Code0 chat screenshots shared for this repository. Additional tasks should be added only when supported by the actual Code0 history.
 
-| # | Actual development task completed with Code0 | How the result was independently checked | Outcome |
+| # | Development task asked of Code0 | What the available history shows | Outcome / verification |
 |---|---|---|---|
-| 1 | Add the first verified Code0 task here. | Add the actual test/review performed. | Add the actual result. |
-| 2 | Add the second verified Code0 task here. | Add the actual test/review performed. | Add the actual result. |
-| 3 | Add the third verified Code0 task here. | Add the actual test/review performed. | Add the actual result. |
-| 4 (optional) | Add another verified task here. | Add the actual test/review performed. | Add the actual result. |
-| 5 (optional) | Add another verified task here. | Add the actual test/review performed. | Add the actual result. |
+| 1 | **Project structure exploration:** inspect the project and identify the frontend folder, backend folder, MongoDB models, API routes, and main application entry points. The prompt also explicitly said not to modify files and requested a simple project explanation. | Code0's visible activity shows it checking the working tree, listing repositories and files, and attempting workspace/path searches. Some search and directory commands were blocked or returned errors in the captured session. | The screenshots document the investigation request and attempted exploration, but do not show a completed project-structure explanation. No code modification is claimed for this task. |
+
+To document further Code0 work, add the actual prompt, the response or code it produced, and how you reviewed or tested the result. Do not claim a change was implemented or verified unless it was actually completed.
 
 ## Security notes
 
