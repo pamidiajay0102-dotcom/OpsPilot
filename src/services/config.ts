@@ -5,7 +5,8 @@
 
 const env = import.meta.env;
 
-export const API_URL: string = env["VITE_API_URL"] ?? "http://localhost:5000/api";
+export const API_URL: string =
+  env["VITE_API_URL"] ?? "https://opspilot-1-nxos.onrender.com/api";
 export const isDemoMode: boolean = env["VITE_USE_DEMO_DATA"] !== "false";
 
 export const TOKEN_KEY = "opspilot_token";
