@@ -165,16 +165,6 @@ Backend:
 ```bash
 npm test
 ```
-
-## Screenshots and demonstration
-
-Screenshots and a recorded walkthrough have not yet been added to this repository. Add genuine application captures under `docs/screenshots/` and embed them here, for example:
-
-```md
-![OpsPilot dashboard](docs/screenshots/dashboard.png)
-![Ticket management](docs/screenshots/tickets.png)
-```
-
 **Live API base URL currently configured in the frontend example:** https://opspilot-1-nxos.onrender.com/api
 
 A frontend live-demo URL and a short screen-recording link should be added here once confirmed. The API URL above is an API endpoint, not a clickable frontend demonstration.
